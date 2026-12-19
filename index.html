@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rolect — Logística, Hotelaria e Agricultura em Portugal</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 12px 0 32px; gap: 12px; flex-wrap: wrap; }
+    .brand { font-size: 1.5rem; font-weight: 800; letter-spacing: 0.04em; color: var(--accent); }
+    .lang-btn { background: var(--card); color: var(--text); border: 1px solid #334155; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    .hero { background: var(--card); border: 1px solid #334155; border-radius: 16px; padding: 36px 28px; margin-bottom: 28px; }
+    .hero h1 { font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.15; margin-bottom: 14px; }
+    .hero p { color: var(--muted); max-width: 680px; margin-bottom: 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; text-decoration: none; padding: 12px 18px; border-radius: 10px; font-weight: 700; }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-wa { background: var(--accent-2); color: #052e16; }
+    .btn-ghost { border: 1px solid #475569; color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-bottom: 32px; }
+    .card { background: var(--card); border: 1px solid #334155; border-radius: 14px; padding: 22px; }
+    .card h2 { font-size: 1.15rem; margin-bottom: 8px; color: var(--accent); }
+    .card p { color: var(--muted); font-size: 0.96rem; }
+    footer { border-top: 1px solid #1e293b; padding: 24px 0; color: var(--muted); font-size: 0.92rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer a { color: var(--text); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">ROLECT</div>
+      <button class="lang-btn" id="langToggle" type="button">EN / PT</button>
+    </header>
+
+    <section class="hero">
+      <h1 data-pt="Soluções B2B em Logística, Hotelaria e Agricultura em Portugal"
+          data-en="B2B Workforce & Operations in Logistics, Hospitality & Agriculture">
+        Soluções B2B em Logística, Hotelaria e Agricultura em Portugal
+      </h1>
+      <p data-pt="Apoio operacional fiável para empresas em todo o país — armazéns, restauração e hotelaria, e serviços agrícolas (CAE 01610)."
+         data-en="Reliable operational support for businesses across Portugal — warehousing, hospitality, and agricultural services (CAE 01610).">
+        Apoio operacional fiável para empresas em todo o país — armazéns, restauração e hotelaria, e serviços agrícolas (CAE 01610).
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:comercial@rolect.com" data-pt="Pedir Orçamento" data-en="Request a Quote">Pedir Orçamento</a>
+        <a class="btn btn-wa" href="https://wa.me/351920301707" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:rh@rolect.com" data-pt="Candidaturas (RH)" data-en="Careers (HR)">Candidaturas (RH)</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2 data-pt="Armazenagem e Logística" data-en="Warehousing & Logistics">Armazenagem e Logística</h2>
+        <p data-pt="Preparação de encomendas, cargas e descargas, organização de stock e apoio a centros de distribuição."
+           data-en="Order picking, loading/unloading, inventory support, and distribution center operations.">
+          Preparação de encomendas, cargas e descargas, organização de stock e apoio a centros de distribuição.
+        </p>
+      </div>
+      <div class="card">
+        <h2 data-pt="Hotelaria e Restauração" data-en="Hospitality & Catering">Hotelaria e Restauração</h2>
+        <p data-pt="Equipas de apoio para hotéis, eventos, sala e copa com foco em pontualidade e padrões de serviço."
+           data-en="Support crews for hotels, events, dining rooms, and kitchens focused on punctuality and standards.">
+          Equipas de apoio para hotéis, eventos, sala e copa com foco em pontualidade e padrões de serviço.
+        </p>
+      </div>
+      <div class="card">
+        <h2 data-pt="Agricultura (CAE 01610)" data-en="Agriculture (CAE 01610)">Agricultura (CAE 01610)</h2>
+        <p data-pt="Prestação de serviços agrícolas sazonais e contínuos com cumprimento rigoroso de prazos."
+           data-en="Seasonal and ongoing agricultural support services delivered on schedule.">
+          Prestação de serviços agrícolas sazonais e contínuos com cumprimento rigoroso de prazos.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>rolect.com</strong> ·
+        <a href="mailto:geral@rolect.com">geral@rolect.com</a> ·
+        <a href="mailto:comercial@rolect.com">comercial@rolect.com</a> ·
+        <a href="mailto:rh@rolect.com">rh@rolect.com</a>
+      </div>
+      <div>+351 920 301 707</div>
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById('langToggle');
+    let lang = 'pt';
+    btn.addEventListener('click', () => {
+      lang = lang === 'pt' ? 'en' : 'pt';
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-pt]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+    });
+  </script>
+</body>
+</html>
